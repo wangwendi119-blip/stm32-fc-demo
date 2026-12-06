@@ -1,0 +1,39 @@
+# Keil / MDK
+*.uvguix.*
+*.uvoptx
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.scvd
+*.dep
+*.crf
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.htm
+*.sct
+*.bak
+*.iex
+
+# STM32CubeIDE
+Debug/
+Release/
+.settings/
+.metadata/
+.cproject
+.project
+
+# 通用
+build/
+dist/
+Thumbs.db
+.DS_Store
+desktop.ini
+*.log
+*.tmp
